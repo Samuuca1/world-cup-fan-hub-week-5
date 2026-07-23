@@ -65,3 +65,17 @@ INSERT INTO MATCHES (home_team_id, away_team_id, match_time, status, home_score,
 INSERT INTO MATCHES (home_team_id, away_team_id, match_time, status, home_score, away_score) VALUES (3, 4, '2026-06-16 20:00:00', 'SCHEDULED', 0, 0);
 INSERT INTO MATCHES (home_team_id, away_team_id, match_time, status, home_score, away_score) VALUES (7, 8, '2026-06-17 19:00:00', 'SCHEDULED', 0, 0);
 
+
+-- Sample watch events for Lab 4 pagination, sorting, and filtering tests
+INSERT INTO WATCH_EVENTS (title, venue, event_time, capacity, match_id) VALUES ('Toronto Opening Watch Party', 'Toronto Community Centre', '2026-09-01 18:00:00', 120, 1);
+INSERT INTO WATCH_EVENTS (title, venue, event_time, capacity, match_id) VALUES ('Downtown Football Night', 'Toronto Sports Bar', '2026-09-02 19:30:00', 80, 2);
+INSERT INTO WATCH_EVENTS (title, venue, event_time, capacity, match_id) VALUES ('Brazil Fan Celebration', 'Mississauga Celebration Hall', '2026-09-03 20:00:00', 200, 3);
+INSERT INTO WATCH_EVENTS (title, venue, event_time, capacity, match_id) VALUES ('Canada Supporters Meetup', 'Toronto Public Library Hall', '2026-09-04 17:00:00', 45, 1);
+INSERT INTO WATCH_EVENTS (title, venue, event_time, capacity, match_id) VALUES ('Family World Cup Watch', 'Brampton Recreation Centre', '2026-09-05 14:00:00', 60, 2);
+INSERT INTO WATCH_EVENTS (title, venue, event_time, capacity, match_id) VALUES ('Late Night Match Party', 'North York Sports Lounge', '2026-09-06 21:00:00', 35, 3);
+INSERT INTO WATCH_EVENTS (title, venue, event_time, capacity, match_id) VALUES ('Students Watch Together', 'Humber College Auditorium', '2026-09-07 16:30:00', 150, 1);
+INSERT INTO WATCH_EVENTS (title, venue, event_time, capacity, match_id) VALUES ('Outdoor Soccer Screening', 'Toronto Waterfront Park', '2026-09-08 18:30:00', 300, 2);
+INSERT INTO WATCH_EVENTS (title, venue, event_time, capacity, match_id) VALUES ('Small Group Match Night', 'Etobicoke Cafe', '2026-09-09 19:00:00', 20, 3);
+INSERT INTO WATCH_EVENTS (title, venue, event_time, capacity, match_id) VALUES ('Championship Preview Party', 'Toronto Convention Centre', '2026-09-10 20:30:00', 500, 1);
+INSERT INTO WATCH_EVENTS (title, venue, event_time, capacity, match_id) VALUES ('Morning Football Breakfast', 'Scarborough Community Hall', '2026-09-11 10:00:00', 70, 2);
+INSERT INTO WATCH_EVENTS (title, venue, event_time, capacity, match_id) VALUES ('International Fans Gathering', 'Toronto Cultural Centre', '2026-09-12 18:00:00', 95, 3);
